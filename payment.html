@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f37">
+    <meta name="description" content="Epsilon Clubs membership payment information and online checkout status.">
+    <title>Membership Payment | Epsilon Clubs</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/epsilon-favicon.png">
+    <link rel="apple-touch-icon" href="assets/epsilon-favicon.png">
+    <meta name="robots" content="noindex,nofollow">
+    <script type="module" src="js/tracking.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script type="module" src="js/site-nav.js"></script>
+    <script type="module" src="js/virtual-depth.js"></script>
+    <script type="module" src="js/chat-widget.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="membership.html">Membership</a>
+        <a href="about.html">About Epsilon</a>
+        <a class="nav-cta nav-employee" href="employee.html">Employee login <span aria-hidden="true">↗</span></a>
+        <a href="member-login.html">Member login</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero payment-hero" aria-labelledby="payment-title">
+        <img class="page-hero__image" src="assets/poolside.jpg" alt="A tranquil resort pool">
+        <div class="page-hero__content">
+          <p class="eyebrow eyebrow--light"><span></span> Membership payment information</p>
+          <h1 id="payment-title">A clear plan.<br><em>A secure way to pay.</em></h1>
+          <p class="page-hero__intro">Razorpay has been selected for hosted checkout. Online payment is not active yet because the membership prices and Epsilon’s merchant account setup are not confirmed.</p>
+          <div class="payment-status" role="status">
+            <span class="payment-status__dot" aria-hidden="true"></span>
+            <span>Online checkout is not available yet. No payment will be collected here.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section payment-section" aria-labelledby="payment-plans-title">
+        <div class="section-wrap">
+          <div class="page-section__heading">
+            <p class="eyebrow"><span></span> Choose with confidence</p>
+            <h2 id="payment-plans-title">Review your membership options.</h2>
+            <p>The published plan summary does not list membership purchase prices. Contact Epsilon to confirm the amount due, taxes, annual maintenance charge, and applicable agreement before making a payment.</p>
+          </div>
+          <div class="payment-plan-grid">
+            <article class="payment-plan-card">
+              <span>3-year plan</span>
+              <h3>Elite</h3>
+              <p>18 total nights · Domestic notified resorts · Published 3-star stay category</p>
+              <strong>Price to be confirmed</strong>
+              <small>Published annual maintenance charge: ₹7,999*</small>
+            </article>
+            <article class="payment-plan-card payment-plan-card--featured">
+              <span>5-year plan</span>
+              <h3>Prime</h3>
+              <p>30 total nights · Domestic and eligible Asian destinations · Published 4-star stay category</p>
+              <strong>Price to be confirmed</strong>
+              <small>Published annual maintenance charge: ₹7,999*</small>
+            </article>
+            <article class="payment-plan-card">
+              <span>10-year plan</span>
+              <h3>Premium</h3>
+              <p>60 total nights · Domestic and eligible Asian destinations · Published 4–5-star stay category</p>
+              <strong>Price to be confirmed</strong>
+              <small>Published annual maintenance charge: ₹8,999*</small>
+            </article>
+          </div>
+          <p class="payment-footnote">*Maintenance charges are quoted from the published membership summary and must be reconfirmed. Whether the first year’s charge is added to the purchase amount has not been confirmed.</p>
+        </div>
+      </section>
+
+      <section class="page-section page-section--sand payment-setup" aria-labelledby="payment-setup-title">
+        <div class="section-wrap payment-setup__layout">
+          <div>
+            <p class="eyebrow"><span></span> Checkout readiness</p>
+            <h2 id="payment-setup-title">Your payment deserves a proper setup.</h2>
+            <p>Once Epsilon confirms its prices and activates its Razorpay merchant account, checkout can be connected through Razorpay’s hosted payment window. Payment credentials will stay on the server; card details will not be collected by this website.</p>
+          </div>
+          <ol class="payment-setup__steps">
+            <li><span>01</span><div><strong>Confirm the amount</strong><p>Membership price, first-year maintenance charge, and applicable taxes.</p></div></li>
+            <li><span>02</span><div><strong>Activate merchant checkout</strong><p>Configure Epsilon’s Razorpay keys securely on the server.</p></div></li>
+            <li><span>03</span><div><strong>Pay after reviewing terms</strong><p>Checkout becomes available only after the amount and account are verified.</p></div></li>
+          </ol>
+          <div class="payment-actions">
+            <button class="button button--green" type="button" disabled aria-disabled="true">Online payment not active</button>
+            <a class="text-link" href="contact.html#contact-details">Ask Epsilon about payment options <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-chat-widget-root></div>
+    <footer class="site-footer">
+      <section class="footer-employee-callout" aria-labelledby="footer-employee-title">
+        <div class="footer-employee-callout__copy">
+          <p>FOR EPSILON MEMBERS</p>
+          <h2 id="footer-employee-title">Make room for <em>memorable stays.</em></h2>
+          <span>Member access, plus secure tools for the Epsilon team.</span>
+        </div>
+        <div class="footer-employee-callout__actions">
+          <a class="footer-employee-callout__link" href="member-login.html">Member login <span aria-hidden="true">↗</span></a>
+          <a class="footer-employee-callout__secondary" href="employee.html">Employee login</a>
+        </div>
+      </section>
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="index.html#top" aria-label="Epsilon Clubs home">
+          <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+        </a>
+        <p>Make memories. Stay connected.</p>
+        <a class="footer-contact" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="site-footer__details">
+        <section class="site-footer__detail">
+          <h3>Ahmedabad Head Office</h3>
+          <address>520, Time Square Arcade, Thaltej–Shilaj Road, near Baghban Party Plot Road, Thaltej, Ahmedabad, Gujarat 380059</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Mumbai Office</h3>
+          <address>401, 4th Floor, 1 Aerocity, Sakinaka Safedpul, Andheri Kurla Road, Andheri (East), Mumbai 400072</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Contact Epsilon</h3>
+          <a href="tel:18003096110">Toll-free: 18003-096110</a>
+          <a href="https://wa.me/919867561744" target="_blank" rel="noreferrer">WhatsApp: +91 98675 61744</a>
+          <a href="https://wa.me/917069269270" target="_blank" rel="noreferrer">WhatsApp: +91 70692 69270</a>
+          <a href="mailto:hello@epsilonclubs.com">hello@epsilonclubs.com</a>
+        </section>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Made for time well spent.</span>
+        <span class="footer-links">
+          <a href="mumbai.html">Mumbai</a>
+          <a href="ahmedabad.html">Ahmedabad</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="membership.html">Membership</a>
+        </span>
+      </div>
+      <p class="site-footer__copyright">Copyright: Epsilon Clubs and Resorts Pvt Ltd - 2023–2026.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c302b">
+    <meta name="description" content="A 3D-style homepage preview for Epsilon Clubs.">
+    <title>Epsilon Clubs | 3D Homepage Preview</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/epsilon-favicon.png">
+    <meta name="robots" content="noindex,nofollow">
+    <script type="module" src="js/tracking.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/virtual-preview.css">
+    <script type="module" src="js/site-nav.js"></script>
+    <script type="module" src="js/virtual-preview.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="membership.html">Membership</a>
+        <a href="about.html">About Epsilon</a>
+        <a class="nav-cta nav-employee" href="employee.html">Employee login <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="virtual-hero" id="top" aria-labelledby="virtual-title">
+        <div class="virtual-hero__glow" aria-hidden="true"></div>
+        <div class="virtual-hero__copy">
+          <p class="eyebrow eyebrow--light"><span></span> A new way to explore Epsilon</p>
+          <h1 id="virtual-title">Step into your <em>next escape.</em></h1>
+          <p class="virtual-hero__intro">A first look at a more immersive Epsilon experience. Explore layered destinations, find your kind of stay, and make room for time well spent.</p>
+          <div class="virtual-hero__actions">
+            <a class="button button--light" href="destinations.html">Explore destinations <span aria-hidden="true">↗</span></a>
+            <a class="virtual-hero__text-link" href="#virtual-portals">See where you can go <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="virtual-preview-note"><span></span> Homepage showcase · 3D depth effects across the site</p>
+        </div>
+
+        <div class="virtual-stage" data-virtual-scene aria-label="Interactive layered preview of an Epsilon getaway">
+          <div class="virtual-stage__halo" aria-hidden="true"></div>
+          <article class="virtual-scene__main">
+            <img src="assets/hero-stay.jpg" alt="A welcoming Epsilon Clubs stay surrounded by greenery">
+            <div class="virtual-scene__main-copy">
+              <span>EPSILON CLUBS · INDIA</span>
+              <h2>Find your place to pause.</h2>
+            </div>
+          </article>
+          <a class="virtual-scene__float virtual-scene__float--left" href="destinations.html">
+            <img src="assets/poolside.jpg" alt="A relaxing poolside holiday">
+            <span><small>01 / UNWIND</small>Slow down</span>
+          </a>
+          <a class="virtual-scene__float virtual-scene__float--right" href="membership.html">
+            <img src="assets/family.jpg" alt="Family time at an Epsilon Clubs destination">
+            <span><small>02 / TOGETHER</small>Stay closer</span>
+          </a>
+          <div class="virtual-scene__badge"><span>✦</span> Your escape, in full view</div>
+          <span class="virtual-scene__orbit" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="virtual-portals" id="virtual-portals" aria-labelledby="portals-title">
+        <div class="virtual-portals__heading">
+          <p class="eyebrow"><span></span> Your world, your way</p>
+          <h2 id="portals-title">Choose where to <em>wander.</em></h2>
+          <p>These preview portals connect to the existing Epsilon pages.</p>
+        </div>
+        <div class="virtual-portals__grid">
+          <a class="virtual-portal" href="destinations.html">
+            <img src="assets/freedom.jpg" alt="A scenic getaway destination">
+            <span>Discover stays <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="virtual-portal" href="membership.html">
+            <img src="assets/beach.jpg" alt="A peaceful beach escape">
+            <span>Explore membership <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="virtual-portal" href="about.html">
+            <img src="assets/childhood.jpg" alt="A family sharing a beach holiday">
+            <span>Meet Epsilon <b aria-hidden="true">↗</b></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="virtual-preview-footer">
+      <a class="brand brand--footer" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <p>Site-wide 3D depth · Epsilon Clubs</p>
+      <a href="index.html">Return to the current website <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>

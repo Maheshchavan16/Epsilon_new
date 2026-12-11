@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f37">
+    <meta name="description" content="Secure employee sign-in for Epsilon Clubs staff.">
+    <title>Employee Login | Epsilon Clubs</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/epsilon-favicon.png">
+    <link rel="apple-touch-icon" href="assets/epsilon-favicon.png">
+    <meta name="robots" content="noindex,nofollow">
+    <script type="module" src="js/tracking.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script type="module" src="js/site-nav.js"></script>
+    <script type="module" src="js/employee-login.js"></script>
+    <script type="module" src="js/virtual-depth.js"></script>
+    <script type="module" src="js/chat-widget.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="membership.html">Membership</a>
+        <a href="about.html">About Epsilon</a>
+        <a class="nav-cta nav-employee" href="employee.html" aria-current="page">Employee login <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="employee-section page-section page-section--sand">
+        <div class="employee-card">
+          <p class="eyebrow"><span></span> Epsilon Clubs staff</p>
+          <h1>Employee sign-in</h1>
+          <p class="employee-card__intro">This secure area is for authorized employees. Your password is stored as a salted hash and sessions are protected by an HTTP-only cookie.</p>
+          <p class="employee-status" id="employee-status" role="status" aria-live="polite">Checking the employee service…</p>
+
+          <form class="employee-form" id="employee-login-form" hidden>
+            <label for="employee-email">Username or email address</label>
+            <input id="employee-email" name="email" type="email" value="maheshchavan6098@gmail.com" autocomplete="username" maxlength="254" required>
+            <label for="employee-password">Password</label>
+            <input id="employee-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+            <div class="employee-form__options">
+              <label class="employee-checkbox"><input name="remember" type="checkbox"> Remember me on this device</label>
+              <a href="mailto:hello@epsilonclubs.com?subject=Employee%20password%20reset">Forgot password?</a>
+            </div>
+            <button class="button button--green" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+          </form>
+
+          <form class="employee-form" id="employee-setup-form" hidden>
+            <h2>Set up the first employee account</h2>
+            <p>The setup form is available only while the employee database is empty. Enter the one-time setup token printed in the Node server terminal.</p>
+            <label for="setup-token">One-time setup token</label>
+            <input id="setup-token" name="setupToken" type="password" autocomplete="off" required>
+            <label for="setup-email">Username or email address</label>
+            <input id="setup-email" name="email" type="email" value="maheshchavan6098@gmail.com" autocomplete="username" maxlength="254" required>
+            <label for="setup-password">Create a new password</label>
+            <input id="setup-password" name="password" type="password" autocomplete="new-password" maxlength="128" required>
+            <label for="setup-confirm-password">Confirm password</label>
+            <input id="setup-confirm-password" name="confirmPassword" type="password" autocomplete="new-password" maxlength="128" required>
+            <button class="button button--green" type="submit">Create employee account <span aria-hidden="true">↗</span></button>
+          </form>
+
+          <section class="employee-dashboard" id="employee-dashboard" aria-labelledby="employee-dashboard-title" hidden>
+            <h2 id="employee-dashboard-title">You’re signed in</h2>
+            <p>Signed in as <strong id="employee-account-email"></strong>.</p>
+            <p>The employee portal is ready. Contact your administrator for access to internal company systems.</p>
+            <button class="button button--green" id="employee-logout" type="button">Sign out</button>
+          </section>
+
+          <p class="employee-security-note">Forgot-password requests are handled by the Epsilon team. This page does not send password-reset emails or expose a public reset link.</p>
+        </div>
+      </section>
+    </main>
+
+    <div data-chat-widget-root></div>
+    <footer class="site-footer">
+      <section class="footer-employee-callout" aria-labelledby="footer-employee-title">
+        <div class="footer-employee-callout__copy">
+          <p>FOR EPSILON MEMBERS</p>
+          <h2 id="footer-employee-title">Make room for <em>memorable stays.</em></h2>
+          <span>Member access, plus secure tools for the Epsilon team.</span>
+        </div>
+        <div class="footer-employee-callout__actions">
+          <a class="footer-employee-callout__link" href="member-login.html">Member login <span aria-hidden="true">↗</span></a>
+          <a class="footer-employee-callout__secondary" href="employee.html">Employee login</a>
+        </div>
+      </section>
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="index.html#top" aria-label="Epsilon Clubs home">
+          <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+        </a>
+        <p>Make memories. Stay connected.</p>
+        <a class="footer-contact" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="site-footer__details">
+        <section class="site-footer__detail">
+          <h3>Ahmedabad Head Office</h3>
+          <address>520, Time Square Arcade, Thaltej–Shilaj Road, near Baghban Party Plot Road, Thaltej, Ahmedabad, Gujarat 380059</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Mumbai Office</h3>
+          <address>401, 4th Floor, 1 Aerocity, Sakinaka Safedpul, Andheri Kurla Road, Andheri (East), Mumbai 400072</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Contact Epsilon</h3>
+          <a href="tel:18003096110">Toll-free: 18003-096110</a>
+          <a href="https://wa.me/919867561744" target="_blank" rel="noreferrer">WhatsApp: +91 98675 61744</a>
+          <a href="https://wa.me/917069269270" target="_blank" rel="noreferrer">WhatsApp: +91 70692 69270</a>
+          <a href="mailto:hello@epsilonclubs.com">hello@epsilonclubs.com</a>
+        </section>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Made for time well spent.</span>
+        <span class="footer-links">
+          <a href="mumbai.html">Mumbai</a>
+          <a href="ahmedabad.html">Ahmedabad</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="membership.html">Membership</a>
+          <a href="about.html">About</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2025/03/ECAR-T-C.pdf" target="_blank" rel="noreferrer">Terms</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2024/01/epsilon-clubs-privacy-policy.pdf" target="_blank" rel="noreferrer">Privacy</a>
+        </span>
+      </div>
+      <p class="site-footer__copyright">Copyright: Epsilon Clubs and Resorts Pvt Ltd - 2023–2026.</p>
+    </footer>
+  </body>
+</html>

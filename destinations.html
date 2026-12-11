@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f37">
+    <meta name="description" content="Browse Epsilon Clubs stays in India and beyond, from hill and heritage escapes to beach and city stays.">
+    <title>Resort Destinations in India and Abroad | Epsilon Clubs</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/epsilon-favicon.png">
+    <link rel="apple-touch-icon" href="assets/epsilon-favicon.png">
+    <link rel="canonical" href="https://epsilonclubs.com/destinations.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Epsilon Clubs">
+    <meta property="og:title" content="Resort Destinations in India and Abroad | Epsilon Clubs">
+    <meta property="og:description" content="Browse Epsilon Clubs stays in India and beyond, from hill and heritage escapes to beach and city stays.">
+    <meta property="og:url" content="https://epsilonclubs.com/destinations.html">
+    <meta property="og:image" content="https://epsilonclubs.com/assets/hero-stay.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="module" src="js/tracking.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script type="module" src="js/site-nav.js"></script>
+    <script type="module" src="js/destinations.js"></script>
+    <script type="module" src="js/virtual-depth.js"></script>
+    <script type="module" src="js/chat-widget.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a href="destinations.html" aria-current="page">Destinations</a>
+        <a href="membership.html">Membership</a>
+        <a href="about.html">About Epsilon</a>
+        <a class="nav-cta nav-employee" href="employee.html">Employee login <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-hero" aria-labelledby="page-title">
+        <img class="page-hero__image" src="assets/hills.jpg" alt="A green mountain landscape in India">
+        <div class="page-hero__content">
+          <p class="eyebrow eyebrow--light"><span></span> Your next somewhere</p>
+          <h1 id="page-title">Find a place to <em>feel away.</em></h1>
+          <p class="page-hero__intro">Explore Epsilon stays by setting or search for a place you already have in mind. Contact the team to check current details.</p>
+          <a class="button button--light" href="#all-destinations">See all stays <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="destination-section" id="all-destinations" aria-labelledby="destinations-title">
+        <div class="section-wrap">
+          <div class="page-section__heading">
+            <p class="eyebrow"><span></span> India and beyond</p>
+            <h2 id="destinations-title">Find your next stay.</h2>
+            <p>Explore 64 properties across Epsilon’s published Hills, Wildlife, Beach, Kingdom, Peace and International collections. Confirm current facilities, eligibility and availability with the team.</p>
+          </div>
+
+          <div class="destination-tools">
+            <label class="search-box">
+              <span class="sr-only">Search Epsilon destinations</span>
+              <span class="search-box__icon" aria-hidden="true">⌕</span>
+              <input id="destination-search" type="search" placeholder="Search a destination or stay" autocomplete="off">
+            </label>
+          </div>
+          <div class="category-list" role="group" aria-label="Filter destinations by category">
+            <button class="category-chip is-active" type="button" data-destination-filter="all" aria-pressed="true">All stays</button>
+            <button class="category-chip" type="button" data-destination-filter="hills" aria-pressed="false">Hills</button>
+            <button class="category-chip" type="button" data-destination-filter="wildlife" aria-pressed="false">Wildlife</button>
+            <button class="category-chip" type="button" data-destination-filter="beach" aria-pressed="false">Beach</button>
+            <button class="category-chip" type="button" data-destination-filter="kingdom" aria-pressed="false">Kingdom</button>
+            <button class="category-chip" type="button" data-destination-filter="peace" aria-pressed="false">Peace</button>
+            <button class="category-chip" type="button" data-destination-filter="international" aria-pressed="false">International</button>
+          </div>
+          <p class="results-count" id="destination-results" aria-live="polite"></p>
+          <p class="directory-status" id="directory-status" role="status" aria-live="polite">Loading Epsilon properties…</p>
+          <p class="empty-state" id="destination-empty" hidden>No properties match that search. Try another place or category.</p>
+          <div class="destination-grid" id="destination-grid"></div>
+          <p class="property-data-note">Property descriptions and photographs are from Epsilon’s published listings. Facilities, membership eligibility and availability must be confirmed with Epsilon before booking.</p>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="page-cta section-wrap">
+          <div>
+            <h2>Need help choosing a stay?</h2>
+            <p>Ask Epsilon Clubs about current availability and destination details.</p>
+          </div>
+          <a class="button button--light" href="contact.html">Contact the team <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <div data-chat-widget-root></div>
+    <footer class="site-footer">
+      <section class="footer-employee-callout" aria-labelledby="footer-employee-title">
+        <div class="footer-employee-callout__copy">
+          <p>FOR EPSILON MEMBERS</p>
+          <h2 id="footer-employee-title">Make room for <em>memorable stays.</em></h2>
+          <span>Member access, plus secure tools for the Epsilon team.</span>
+        </div>
+        <div class="footer-employee-callout__actions">
+          <a class="footer-employee-callout__link" href="member-login.html">Member login <span aria-hidden="true">↗</span></a>
+          <a class="footer-employee-callout__secondary" href="employee.html">Employee login</a>
+        </div>
+      </section>
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="index.html#top" aria-label="Epsilon Clubs home">
+          <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+        </a>
+        <p>Make memories. Stay connected.</p>
+        <a class="footer-contact" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="site-footer__details">
+        <section class="site-footer__detail">
+          <h3>Ahmedabad Head Office</h3>
+          <address>520, Time Square Arcade, Thaltej–Shilaj Road, near Baghban Party Plot Road, Thaltej, Ahmedabad, Gujarat 380059</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Mumbai Office</h3>
+          <address>401, 4th Floor, 1 Aerocity, Sakinaka Safedpul, Andheri Kurla Road, Andheri (East), Mumbai 400072</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Contact Epsilon</h3>
+          <a href="tel:18003096110">Toll-free: 18003-096110</a>
+          <a href="https://wa.me/919867561744" target="_blank" rel="noreferrer">WhatsApp: +91 98675 61744</a>
+          <a href="https://wa.me/917069269270" target="_blank" rel="noreferrer">WhatsApp: +91 70692 69270</a>
+          <a href="mailto:hello@epsilonclubs.com">hello@epsilonclubs.com</a>
+        </section>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Made for time well spent.</span>
+        <span class="footer-links">
+          <a href="mumbai.html">Mumbai</a>
+          <a href="ahmedabad.html">Ahmedabad</a>
+          <a href="index.html#experiences">Experiences</a>
+          <a href="about.html">About</a>
+          <a href="membership.html">Membership</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2025/03/ECAR-T-C.pdf" target="_blank" rel="noreferrer">Terms</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2024/01/epsilon-clubs-privacy-policy.pdf" target="_blank" rel="noreferrer">Privacy</a>
+        </span>
+      </div>
+      <p class="site-footer__copyright">Copyright: Epsilon Clubs and Resorts Pvt Ltd - 2023–2026.</p>
+    </footer>
+  </body>
+</html>

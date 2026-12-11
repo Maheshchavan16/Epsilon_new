@@ -1,0 +1,751 @@
+[
+  {
+    "id": "the-twin-tower-shimla",
+    "name": "The Twin Tower, Shimla",
+    "category": "Hills",
+    "location": "Shimla",
+    "description": "A comfortable stay with scenic hill views and easy access to Shimla’s attractions. Ideal for relaxed holidays with modern amenities in a serene setting.",
+    "image": "assets/properties/the-twin-tower-shimla.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "regenta-resort-spa-shimla",
+    "name": "Regenta Resort & Spa, Shimla",
+    "category": "Hills",
+    "location": "Shimla",
+    "description": "A premium resort offering luxury rooms, spa experiences, and mountain vistas. Perfect for rejuvenation amid nature with refined hospitality.",
+    "image": "assets/properties/regenta-resort-spa-shimla.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Spa",
+      "Views"
+    ]
+  },
+  {
+    "id": "manali-heights-manali",
+    "name": "Manali Heights, Manali",
+    "category": "Hills",
+    "location": "Manali",
+    "description": "Set amidst apple orchards, this resort blends comfort with Himalayan charm. Great for peaceful stays with panoramic valley and snow-clad views.",
+    "image": "assets/properties/manali-heights-manali.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "paradise-the-whitehouse-manali",
+    "name": "Paradise - The Whitehouse, Manali",
+    "category": "Hills",
+    "location": "Manali",
+    "description": "A cozy retreat offering warm hospitality and scenic surroundings. Ideal for families and couples seeking comfort close to nature.",
+    "image": "assets/properties/paradise-the-whitehouse-manali.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": []
+  },
+  {
+    "id": "kavish-haveli-resort-kumbhalgarh",
+    "name": "Kavish Haveli Resort, Kumbhalgarh",
+    "category": "Hills",
+    "location": "Kumbhalgarh",
+    "description": "A heritage-style resort reflecting Rajasthani culture and elegance. Located near Kumbhalgarh Fort, it offers royal ambiance and tranquility.",
+    "image": "assets/properties/kavish-haveli-resort-kumbhalgarh.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": []
+  },
+  {
+    "id": "the-kumbha-palace-kumbhalgarh",
+    "name": "The Kumbha Palace, Kumbhalgarh",
+    "category": "Hills",
+    "location": "Kumbhalgarh",
+    "description": "A majestic stay inspired by regal architecture and traditional décor. Perfect for experiencing history, comfort, and scenic Aravalli views.",
+    "image": "assets/properties/the-kumbha-palace-kumbhalgarh.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "patang-residency-saputara",
+    "name": "Patang Residency, Saputara",
+    "category": "Hills",
+    "location": "Saputara",
+    "description": "A comfortable hotel located near Saputara’s main attractions. Ideal for budget-friendly stays with convenient access to sightseeing.",
+    "image": "assets/properties/patang-residency-saputara.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": []
+  },
+  {
+    "id": "aakar-lords-inn-saputara",
+    "name": "Aakar Lords Inn, Saputara",
+    "category": "Hills",
+    "location": "Saputara",
+    "description": "A modern hotel offering well-appointed rooms and courteous service. Suitable for leisure travelers seeking comfort in the hill station.",
+    "image": "assets/properties/aakar-lords-inn-saputara.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": []
+  },
+  {
+    "id": "misty-lake-resort-munnar",
+    "name": "Misty Lake Resort, Munnar",
+    "category": "Hills",
+    "location": "Munnar",
+    "description": "A nature-surrounded resort near serene lakes and viewpoints. Perfect for relaxing getaways amid lush greenery and calm weather.",
+    "image": "assets/properties/misty-lake-resort-munnar.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "sterling-resort-munnar",
+    "name": "Sterling Resort, Munnar",
+    "category": "Hills",
+    "location": "Munnar",
+    "description": "A well-known resort offering beautiful tea garden and mountain views. Great for family vacations with quality amenities and activities.",
+    "image": "assets/properties/sterling-resort-munnar.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views",
+      "Activities"
+    ]
+  },
+  {
+    "id": "valley-view-resort-mahabaleshwar",
+    "name": "Valley View Resort, Mahabaleshwar",
+    "category": "Hills",
+    "location": "Mahabaleshwar",
+    "description": "Offers panoramic views of valleys and misty hills, with a quiet setting suited to a relaxed stay.",
+    "image": "assets/properties/valley-view-resort-mahabaleshwar.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "blue-county-resort-panchgani",
+    "name": "Blue County Resort, Panchgani",
+    "category": "Hills",
+    "location": "Panchgani",
+    "description": "A serene hillside getaway surrounded by lush greenery and sweeping valley views. It’s known for its peaceful vibe, cozy stay options, and a refreshing escape from city life.",
+    "image": "assets/properties/blue-county-resort-panchgani.jpg",
+    "sourcePage": "https://epsilonclubs.com/hills/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "gir-lion-safari-camp-sasan-gir",
+    "name": "Gir Lion Safari Camp, Sasan Gir",
+    "category": "Wildlife",
+    "location": "Sasan Gir",
+    "description": "Luxury tents set close to the Gir forest, offering an immersive wildlife stay. Known for warm hospitality, nature trails, and lion safaris. Perfect blend of adventure, comfort, and rustic charm.",
+    "image": "assets/properties/gir-lion-safari-camp-sasan-gir.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Nature walks",
+      "Activities"
+    ]
+  },
+  {
+    "id": "jagira-ananta-elite-sasan-gir",
+    "name": "Jagira Ananta Elite, Sasan Gir",
+    "category": "Wildlife",
+    "location": "Sasan Gir",
+    "description": "A premium resort surrounded by lush greenery near Gir National Park. Spacious villas, serene ambiance, and refined dining experiences. Ideal for relaxed wildlife getaways with modern comforts.",
+    "image": "assets/properties/jagira-ananta-elite-sasan-gir.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "the-baakhli-resort-corbett",
+    "name": "The Baakhli Resort, Corbett",
+    "category": "Wildlife",
+    "location": "Corbett",
+    "description": "Eco-friendly resort inspired by local Kumaoni village architecture. Peaceful setting with nature walks, birdlife, and forest views. A soulful stay close to Corbeet’s wild beauty.",
+    "image": "assets/properties/the-baakhli-resort-corbett.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Nature walks",
+      "Views"
+    ]
+  },
+  {
+    "id": "welcome-hotel-by-itc-corbett",
+    "name": "Welcome Hotel by ITC, Corbett",
+    "category": "Wildlife",
+    "location": "Corbett",
+    "description": "Elegant riverside retreat offering luxury amid the forested landscape. Signature ITC hospitality, fine dining, and wellness experiences. Great choice for upscale stays near Corbeet National Park.",
+    "image": "assets/properties/welcome-hotel-by-itc-corbett.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "spice-lap-resort-thekkady",
+    "name": "Spice Lap Resort, Thekkady",
+    "category": "Wildlife",
+    "location": "Thekkady",
+    "description": "Boutique hillside resort overlooking spice plantations and forests. Known for calm vibes, plantation walks, and scenic views. A cozy base to explore Periyar wildlife and local culture.",
+    "image": "assets/properties/spice-lap-resort-thekkady.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Nature walks",
+      "Views"
+    ]
+  },
+  {
+    "id": "poetree-sarovar-portico-thekkady",
+    "name": "Poetree Sarovar Portico, Thekkady",
+    "category": "Wildlife",
+    "location": "Thekkady",
+    "description": "Contemporary resort set against misty hills and lush greenery. Stylish rooms, infinity pool, and relaxing atmosphere. Ideal for comfort-focused nature escapes in Thekkady.",
+    "image": "assets/properties/poetree-sarovar-portico-thekkady.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Pool"
+    ]
+  },
+  {
+    "id": "tree-house-pugmark-ranthambhore",
+    "name": "Tree House Pugmark, Ranthambhore",
+    "category": "Wildlife",
+    "location": "Ranthambhore",
+    "description": "Unique tree house–style accommodation near Ranthambhore National Park. Rustic design paired with wildlife-centric experiences. Perfect for adventurous travelers and tiger safari enthusiasts.",
+    "image": "assets/properties/tree-house-pugmark-ranthambhore.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Activities"
+    ]
+  },
+  {
+    "id": "heritage-haveli-ranthambhore",
+    "name": "Heritage Haveli, Ranthambhore",
+    "category": "Wildlife",
+    "location": "Ranthambhore",
+    "description": "Traditional haveli-style hotel reflecting Rajasthani charm. Warm hospitality, ethnic décor, and homely comfort. A culturally rich stay close to Ranthambhore safaris.",
+    "image": "assets/properties/heritage-haveli-ranthambhore.jpg",
+    "sourcePage": "https://epsilonclubs.com/wildlife/",
+    "features": [
+      "Activities"
+    ]
+  },
+  {
+    "id": "baga-hideout-resort-goa",
+    "name": "Baga Hideout Resort, Goa",
+    "category": "Beach",
+    "location": "Goa",
+    "description": "Tucked away near the lively Baga stretch, offering a calm and cozy escape. Surrounded by greenery with easy access to beaches and nightlife. Ideal for travelers who want peace without missing the Goa buzz.",
+    "image": "assets/properties/baga-hideout-resort-goa.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "bogmallo-beach-resort-goa",
+    "name": "Bogmallo Beach Resort, Goa",
+    "category": "Beach",
+    "location": "Goa",
+    "description": "Perched on a hill overlooking Bogmallo Beach with stunning sea views. Known for spacious rooms and a private beach feel. Perfect for relaxed seaside holidays and sunset lovers.",
+    "image": "assets/properties/bogmallo-beach-resort-goa.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": [
+      "Spa",
+      "Views"
+    ]
+  },
+  {
+    "id": "aadisaktthi-resort-kovalam",
+    "name": "Aadisaktthi Resort, Kovalam",
+    "category": "Beach",
+    "location": "Kovalam",
+    "description": "A serene beachfront resort inspired by traditional Kerala aesthetics. Offers tranquil surroundings and easy access to Kovalam Beach. Great for rejuvenation, yoga, and peaceful coastal stays.",
+    "image": "assets/properties/aadisaktthi-resort-kovalam.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": [
+      "Beach access",
+      "Activities"
+    ]
+  },
+  {
+    "id": "uday-samudra-hotel-kovalam",
+    "name": "Uday Samudra Hotel, Kovalam",
+    "category": "Beach",
+    "location": "Kovalam",
+    "description": "A premium beach resort spread across lush landscaped grounds. Features multiple pools, sea-facing rooms, and private beach access. Ideal for luxury stays, family vacations, and wellness retreats.",
+    "image": "assets/properties/uday-samudra-hotel-kovalam.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": [
+      "Pool",
+      "Spa",
+      "Beach access"
+    ]
+  },
+  {
+    "id": "krishna-beach-resort-diu",
+    "name": "Krishna Beach Resort, Diu",
+    "category": "Beach",
+    "location": "Diu",
+    "description": "Located close to the quiet beaches of Diu with a laid-back vibe. Simple, comfortable accommodation near the Arabian Sea. Best suited for relaxed getaways and budget-friendly stays.",
+    "image": "assets/properties/krishna-beach-resort-diu.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "radhika-beach-resort-diu",
+    "name": "Radhika Beach Resort, Diu",
+    "category": "Beach",
+    "location": "Diu",
+    "description": "Situated near the shoreline offering pleasant sea breezes. Known for its calm environment and friendly hospitality. A good choice for peaceful beach holidays in Diu.",
+    "image": "assets/properties/radhika-beach-resort-diu.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "nest-beacon-resort-daman",
+    "name": "Nest Beacon Resort, Daman",
+    "category": "Beach",
+    "location": "Daman",
+    "description": "A modern resort with easy access to Daman’s beaches and attractions. Offers comfortable rooms and contemporary amenities. Suitable for leisure trips and short coastal escapes.",
+    "image": "assets/properties/nest-beacon-resort-daman.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "the-gold-beach-resort-daman",
+    "name": "The Gold Beach Resort, Daman",
+    "category": "Beach",
+    "location": "Daman",
+    "description": "Set right by the beach with scenic ocean views. Combines luxury, comfort, and a relaxed seaside atmosphere. Popular for romantic stays and premium beach vacations.",
+    "image": "assets/properties/the-gold-beach-resort-daman.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "hotel-tsg-grand-port-blair",
+    "name": "Hotel TSG Grand, Port Blair",
+    "category": "Beach",
+    "location": "Port Blair",
+    "description": "A well-located hotel in the heart of Port Blair city. Provides convenient access to markets and tourist spots. Ideal for comfortable stays while exploring the Andaman Islands.",
+    "image": "assets/properties/hotel-tsg-grand-port-blair.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "adhvasaha-resort-port-blair",
+    "name": "Adhvasaha Resort, Port Blair",
+    "category": "Beach",
+    "location": "Port Blair",
+    "description": "Surrounded by nature, offering a peaceful island experience. Blends modern comfort with a tropical setting. Perfect for travelers seeking calm and scenic relaxation.",
+    "image": "assets/properties/adhvasaha-resort-port-blair.jpg",
+    "sourcePage": "https://epsilonclubs.com/beach/",
+    "features": []
+  },
+  {
+    "id": "seasons-park-udaipur",
+    "name": "Seasons Park, Udaipur",
+    "category": "Kingdom",
+    "location": "Udaipur",
+    "description": "A scenic resort in Udaipur set amidst the Aravalli ranges, offering comfortable rooms, a spa, pool, and dining with modern amenities for relaxation and leisure. Guests often praise its peaceful atmosphere and good service.",
+    "image": "assets/properties/seasons-park-udaipur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": [
+      "Pool",
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "justa-sajjangarh-resort-spa-udaipur",
+    "name": "Justa Sajjangarh Resort & Spa, Udaipur",
+    "category": "Kingdom",
+    "location": "Udaipur",
+    "description": "Luxury resort near Sajjangarh (Monsoon Palace) with elegant rooms, rooftop dining, a pool and spa, ideal for couples or family stays close to attractions.",
+    "image": "assets/properties/justa-sajjangarh-resort-spa-udaipur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": [
+      "Pool",
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "nirbana-palace-jaipur",
+    "name": "Nirbana Palace, Jaipur",
+    "category": "Kingdom",
+    "location": "Jaipur",
+    "description": "A heritage-style 4★ hotel in central Jaipur blending traditional décor with modern comfort, featuring a spa, pool, and restaurant near major city sights.",
+    "image": "assets/properties/nirbana-palace-jaipur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": [
+      "Pool",
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "sarovar-premier-jaipur",
+    "name": "Sarovar Premier, Jaipur",
+    "category": "Kingdom",
+    "location": "Jaipur",
+    "description": "Well-appointed hotel in Jaipur’s Lal Kothi area with stylish rooms, multi-cuisine dining, a pool and business facilities, suitable for both leisure and corporate guests.",
+    "image": "assets/properties/sarovar-premier-jaipur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": [
+      "Pool",
+      "Dining"
+    ]
+  },
+  {
+    "id": "hotel-golden-haveli-jaisalmer",
+    "name": "Hotel Golden Haveli, Jaisalmer",
+    "category": "Kingdom",
+    "location": "Jaisalmer",
+    "description": "Highly rated hotel in Jaisalmer with comfortable rooms and warm hospitality, perfect for exploring the “Golden City” and nearby fort.",
+    "image": "assets/properties/hotel-golden-haveli-jaisalmer.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": []
+  },
+  {
+    "id": "chokhi-dhani-the-palace-hotel-jaisalmer",
+    "name": "Chokhi Dhani The Palace Hotel, Jaisalmer",
+    "category": "Kingdom",
+    "location": "Jaisalmer",
+    "description": "Desert-theme resort offering spacious stays with Rajasthani culture, traditional décor and relaxed ambience away from the city buzz.",
+    "image": "assets/properties/chokhi-dhani-the-palace-hotel-jaisalmer.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": [
+      "Spa"
+    ]
+  },
+  {
+    "id": "the-fern-residency-jodhpur",
+    "name": "The Fern Residency, Jodhpur",
+    "category": "Kingdom",
+    "location": "Jodhpur",
+    "description": "Comfortable contemporary hotel in Jodhpur with modern rooms, friendly service and easy access to local attractions like Mehrangarh Fort.",
+    "image": "assets/properties/the-fern-residency-jodhpur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": []
+  },
+  {
+    "id": "fairfield-by-marriott-jodhpur",
+    "name": "Fairfield by Marriott, Jodhpur",
+    "category": "Kingdom",
+    "location": "Jodhpur",
+    "description": "Stylish, reliable Marriott property with well-equipped rooms and amenities, good for business and leisure stays in Jodhpur.",
+    "image": "assets/properties/fairfield-by-marriott-jodhpur.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": []
+  },
+  {
+    "id": "jagat-palace-pushkar",
+    "name": "Jagat Palace, Pushkar",
+    "category": "Kingdom",
+    "location": "Pushkar",
+    "description": "Pleasant hotel in Pushkar offering comfortable accommodations within walking distance of the holy lake and Brahma Temple.",
+    "image": "assets/properties/jagat-palace-pushkar.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": []
+  },
+  {
+    "id": "rawai-luxury-tent-pushkar",
+    "name": "Rawai Luxury Tent, Pushkar",
+    "category": "Kingdom",
+    "location": "Pushkar",
+    "description": "Luxury tented resort near Pushkar’s spiritual core, combining upscale comfort with traditional charm for a unique stay.",
+    "image": "assets/properties/rawai-luxury-tent-pushkar.jpg",
+    "sourcePage": "https://epsilonclubs.com/kingdom/",
+    "features": []
+  },
+  {
+    "id": "regenta-central-somnath",
+    "name": "Regenta Central, Somnath",
+    "category": "Peace",
+    "location": "Somnath",
+    "description": "It’s a 4 Star rated hotel in Somnath on Veraval Bypass Road offering comfortable, modern rooms, free Wi-Fi, outdoor pool and on-site dining, popular with families and tourists visiting the Somnath Temple area.",
+    "image": "assets/properties/regenta-central-somnath.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Wi-Fi",
+      "Pool",
+      "Dining"
+    ]
+  },
+  {
+    "id": "the-fern-residency-somnath",
+    "name": "The Fern Residency, Somnath",
+    "category": "Peace",
+    "location": "Somnath",
+    "description": "The Fern Residency Somnath offers a calm, eco-friendly stay just minutes from the iconic Somnath Temple. It blends modern comfort with thoughtful sustainability, making it ideal for pilgrims and leisure travelers alike.",
+    "image": "assets/properties/the-fern-residency-somnath.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": []
+  },
+  {
+    "id": "dwarkdish-lords-inn",
+    "name": "Dwarkdish Lords Inn",
+    "category": "Peace",
+    "location": "Dwarka, Gujarat",
+    "description": "The Dwarkadhish Lords Inn, Dwarka offers comfortable modern rooms just minutes from the sacred Dwarkadhish Temple. It blends warm hospitality with convenient amenities, making it ideal for pilgrims and leisure travelers alike. The hotel provides a peaceful stay with easy access to the city’s spiritual and cultural highlights.",
+    "image": "assets/properties/dwarkdish-lords-inn.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": []
+  },
+  {
+    "id": "the-fern-sattva-resort",
+    "name": "The Fern Sattva Resort",
+    "category": "Peace",
+    "location": "Baradia Village, Dwarka, Gujarat",
+    "description": "A luxury resort in Baradia Village, Dwarka, Gujarat, offering elegant rooms and suites with modern amenities, an outdoor pool, spa, fitness centre, and multi-cuisine dining for a relaxing stay.",
+    "image": "assets/properties/the-fern-sattva-resort.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Pool",
+      "Spa",
+      "Dining",
+      "Fitness centre"
+    ]
+  },
+  {
+    "id": "mansingh-palace-ajmer",
+    "name": "Mansingh Palace, Ajmer",
+    "category": "Peace",
+    "location": "Ajmer",
+    "description": "A centrally located hotel in Ajmer with a regal palace-style façade, offering comfortable air-conditioned rooms, an on-site restaurant and easy access to local attractions like Ana Sagar Lake and Ajmer Sharif Dargah.",
+    "image": "assets/properties/mansingh-palace-ajmer.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Dining"
+    ]
+  },
+  {
+    "id": "ramada-ajmer",
+    "name": "Ramada Ajmer",
+    "category": "Peace",
+    "location": "Peace",
+    "description": "A well-rated full-service hotel on Kishangarh Road in Ajmer, part of a global chain, featuring modern rooms, dining options and facilities suitable for both leisure and business travellers.",
+    "image": "assets/properties/ramada-ajmer.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Dining"
+    ]
+  },
+  {
+    "id": "bali-resort-extension-katra",
+    "name": "Bali Resort Extension, Katra",
+    "category": "Peace",
+    "location": "Katra",
+    "description": "A popular hotel in Katra near the Vaishno Devi pilgrimage route, known for comfortable accommodation and good guest reviews, making it a good stopover for devotees visiting the shrine.",
+    "image": "assets/properties/bali-resort-extension-katra.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Views"
+    ]
+  },
+  {
+    "id": "sarovar-portico-katra",
+    "name": "Sarovar Portico, Katra",
+    "category": "Peace",
+    "location": "Katra",
+    "description": "A well-located 4★ hotel in Katra offering contemporary rooms, complimentary Wi-Fi and an on-site restaurant; it’s close to transport hubs and serves as a convenient base for pilgrims visiting the Vaishno Devi temple.",
+    "image": "assets/properties/sarovar-portico-katra.jpg",
+    "sourcePage": "https://epsilonclubs.com/peace/",
+    "features": [
+      "Wi-Fi",
+      "Dining"
+    ]
+  },
+  {
+    "id": "majestic-city-retreat-dubai",
+    "name": "Majestic City Retreat, Dubai",
+    "category": "International",
+    "location": "Dubai",
+    "description": "A modern urban escape with stylish rooms and easy access to Dubai’s key attractions. Ideal for travelers who want comfort, convenience, and city vibes.",
+    "image": "assets/properties/majestic-city-retreat-dubai.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "radisson-blu-hotel-deira-creek-dubai",
+    "name": "Radisson Blu Hotel Deira Creek, Dubai",
+    "category": "International",
+    "location": "Dubai",
+    "description": "A well-known upscale hotel in the heart of old Dubai’s business district. Offers elegant rooms, dining options, and excellent connectivity.",
+    "image": "assets/properties/radisson-blu-hotel-deira-creek-dubai.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Dining"
+    ]
+  },
+  {
+    "id": "ramada-colombo",
+    "name": "Ramada, Colombo",
+    "category": "International",
+    "location": "Colombo",
+    "description": "A comfortable city hotel close to shopping, dining, and Colombo’s main roads. Perfect for both business trips and relaxed city stays.",
+    "image": "assets/properties/ramada-colombo.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Dining"
+    ]
+  },
+  {
+    "id": "hilton-residence-colombo",
+    "name": "Hilton Residence, Colombo",
+    "category": "International",
+    "location": "Colombo",
+    "description": "Spacious serviced apartments with premium Hilton hospitality. Ideal for long stays, families, and travelers who want extra space.",
+    "image": "assets/properties/hilton-residence-colombo.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Spa"
+    ]
+  },
+  {
+    "id": "kaani-beach-hotel-maldives",
+    "name": "Kaani Beach Hotel, Maldives",
+    "category": "International",
+    "location": "Maldives",
+    "description": "A popular beachfront hotel on Maafushi Island with stunning ocean views. Great for budget-friendly Maldives experiences and water activities.",
+    "image": "assets/properties/kaani-beach-hotel-maldives.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Beach access",
+      "Views",
+      "Activities"
+    ]
+  },
+  {
+    "id": "season-paradise-hotel-maldives",
+    "name": "Season Paradise Hotel, Maldives",
+    "category": "International",
+    "location": "Maldives",
+    "description": "A modern high-rise hotel offering panoramic sea views and a rooftop pool. Combines comfort, affordability, and easy access to island adventures.",
+    "image": "assets/properties/season-paradise-hotel-maldives.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Pool",
+      "Views"
+    ]
+  },
+  {
+    "id": "hotel-shanker-kathmandu",
+    "name": "Hotel Shanker, Kathmandu",
+    "category": "International",
+    "location": "Kathmandu",
+    "description": "A heritage hotel blending classic Nepalese architecture with modern comfort. Located near Thamel, offering a peaceful retreat in the city.",
+    "image": "assets/properties/hotel-shanker-kathmandu.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "hyatt-regency-kathmandu",
+    "name": "Hyatt Regency, Kathmandu",
+    "category": "International",
+    "location": "Kathmandu",
+    "description": "A luxury resort-style hotel set near the Boudhanath Stupa. Known for its serene gardens, spa, and premium dining.",
+    "image": "assets/properties/hyatt-regency-kathmandu.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Spa",
+      "Dining"
+    ]
+  },
+  {
+    "id": "bangkok-palace-hotel-bangkok",
+    "name": "Bangkok Palace Hotel, Bangkok",
+    "category": "International",
+    "location": "Bangkok",
+    "description": "A centrally located hotel near Pratunam shopping district. Ideal for travelers focused on shopping and city exploration.",
+    "image": "assets/properties/bangkok-palace-hotel-bangkok.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "radisson-blu-plaza-bangkok",
+    "name": "Radisson Blu Plaza, Bangkok",
+    "category": "International",
+    "location": "Bangkok",
+    "description": "A contemporary upscale hotel in Sukhumvit with skyline views. Features stylish rooms, rooftop dining, and excellent transport links.",
+    "image": "assets/properties/radisson-blu-plaza-bangkok.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Dining",
+      "Views"
+    ]
+  },
+  {
+    "id": "the-beverly-hotel-pattaya",
+    "name": "The Beverly Hotel, Pattaya",
+    "category": "International",
+    "location": "Pattaya",
+    "description": "A comfortable hotel close to Pattaya Beach and nightlife spots. Suitable for leisure travelers seeking value and location.",
+    "image": "assets/properties/the-beverly-hotel-pattaya.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "hard-rock-hotel-pattaya",
+    "name": "Hard Rock Hotel, Pattaya",
+    "category": "International",
+    "location": "Pattaya",
+    "description": "A vibrant beachfront hotel with music-themed interiors and lively energy. Perfect for families, couples, and fun-filled vacations.",
+    "image": "assets/properties/hard-rock-hotel-pattaya.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Beach access"
+    ]
+  },
+  {
+    "id": "patong-resort-phuket",
+    "name": "Patong Resort, Phuket",
+    "category": "International",
+    "location": "Phuket",
+    "description": "A resort-style property in the heart of Patong near the beach. Offers relaxation while staying close to Phuket’s nightlife.",
+    "image": "assets/properties/patong-resort-phuket.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "ramada-by-wyndham-phuket",
+    "name": "Ramada by Wyndham, Phuket",
+    "category": "International",
+    "location": "Phuket",
+    "description": "A modern hotel providing comfort and international standards. Ideal for both leisure and short city stays.",
+    "image": "assets/properties/ramada-by-wyndham-phuket.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "ganjali-plaza-hotel-baku",
+    "name": "Ganjali Plaza Hotel, Baku",
+    "category": "International",
+    "location": "Baku",
+    "description": "A centrally located hotel close to Baku’s historic and commercial areas. Offers comfortable rooms and convenient city access.",
+    "image": "assets/properties/ganjali-plaza-hotel-baku.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": []
+  },
+  {
+    "id": "marriott-hotel-boulevard-baku",
+    "name": "Marriott Hotel Boulevard, Baku",
+    "category": "International",
+    "location": "Baku",
+    "description": "A luxury hotel on Baku Boulevard with Caspian Sea views. Known for refined elegance, premium service, and prime location.",
+    "image": "assets/properties/marriott-hotel-boulevard-baku.jpg",
+    "sourcePage": "https://epsilonclubs.com/international/",
+    "features": [
+      "Views"
+    ]
+  }
+]

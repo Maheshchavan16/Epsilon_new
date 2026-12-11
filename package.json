@@ -1,0 +1,17 @@
+{
+  "name": "epsilon-clubs-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.cjs -i css/styles.css -o css/tailwind.css --minify",
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

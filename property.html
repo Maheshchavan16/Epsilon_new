@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f37">
+    <meta name="description" content="Explore an Epsilon Clubs property and confirm current facilities and availability with the team.">
+    <title>Epsilon Clubs | Property details</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/epsilon-favicon.png">
+    <link rel="apple-touch-icon" href="assets/epsilon-favicon.png">
+    <link rel="canonical" id="property-canonical" href="https://epsilonclubs.com/property.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Epsilon Clubs">
+    <meta property="og:title" content="Epsilon Clubs | Property details">
+    <meta property="og:description" content="Explore an Epsilon Clubs property and confirm current facilities and availability with the team.">
+    <meta property="og:url" content="https://epsilonclubs.com/property.html">
+    <meta property="og:image" content="https://epsilonclubs.com/assets/hero-stay.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="module" src="js/tracking.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script type="module" src="js/site-nav.js"></script>
+    <script type="module" src="js/property-detail.js"></script>
+    <script type="module" src="js/virtual-depth.js"></script>
+    <script type="module" src="js/chat-widget.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Epsilon Clubs home">
+        <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a href="destinations.html" aria-current="page">Destinations</a>
+        <a href="membership.html">Membership</a>
+        <a href="about.html">About Epsilon</a>
+        <a class="nav-cta nav-employee" href="employee.html">Employee login <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <p class="property-message section-wrap" id="property-message" role="status" aria-live="polite">Loading property details…</p>
+      <div id="property-content" hidden>
+        <section class="property-hero" aria-labelledby="property-name">
+          <img class="property-hero__image" id="property-image" src="assets/hero-stay.jpg" alt="">
+          <div class="property-hero__shade"></div>
+          <div class="property-hero__content section-wrap">
+            <p class="eyebrow eyebrow--light"><span></span><span id="property-category"></span></p>
+            <h1 id="property-name"></h1>
+            <p class="property-hero__location"><span aria-hidden="true">⌖</span> <span id="property-location"></span></p>
+          </div>
+        </section>
+
+        <section class="page-section property-details" aria-labelledby="property-summary-title">
+          <div class="property-detail-layout section-wrap">
+            <article class="property-summary">
+              <p class="eyebrow"><span></span> Epsilon-listed stay</p>
+              <h2 id="property-summary-title">A little more about this place.</h2>
+              <p class="property-summary__description" id="property-description"></p>
+              <p class="property-summary__note">Property details are based on Epsilon’s published listing and may change. Please confirm current information with the team before booking.</p>
+              <a class="button button--green" id="property-whatsapp" href="https://wa.me/919867561744" target="_blank" rel="noreferrer">Ask about this stay <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <aside class="property-amenities" aria-labelledby="amenities-title">
+              <p class="eyebrow"><span></span> Know before you go</p>
+              <h2 id="amenities-title">Facilities &amp; details</h2>
+              <p class="property-amenities__note">A facility is marked as listed only when it appears in the published description. Please confirm details directly with Epsilon.</p>
+              <ul class="amenity-list">
+                <li class="amenity-item" data-facility="Wi-Fi">
+                  <img src="assets/icons/wifi.svg" alt="" width="26" height="26">
+                  <span><strong>Wi-Fi</strong><small data-facility-status></small></span>
+                </li>
+                <li class="amenity-item" data-facility="Parking">
+                  <img src="assets/icons/parking.svg" alt="" width="26" height="26">
+                  <span><strong>Parking</strong><small data-facility-status></small></span>
+                </li>
+                <li class="amenity-item" data-facility="Breakfast">
+                  <img src="assets/icons/breakfast.svg" alt="" width="26" height="26">
+                  <span><strong>Breakfast</strong><small data-facility-status></small></span>
+                </li>
+              </ul>
+              <div class="property-highlights" id="property-highlights" hidden>
+                <h3>Published highlights</h3>
+                <ul id="property-feature-list"></ul>
+              </div>
+              <a class="text-link" href="membership.html">Learn about membership benefits <span aria-hidden="true">↗</span></a>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page-section page-section--sand">
+          <div class="page-cta section-wrap">
+            <div>
+              <h2>Need help planning this stay?</h2>
+              <p>Ask Epsilon about membership eligibility, current facilities and availability.</p>
+            </div>
+            <a class="button button--light" href="contact.html#contact-details">Contact the team <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div data-chat-widget-root></div>
+    <footer class="site-footer">
+      <section class="footer-employee-callout" aria-labelledby="footer-employee-title">
+        <div class="footer-employee-callout__copy">
+          <p>FOR EPSILON MEMBERS</p>
+          <h2 id="footer-employee-title">Make room for <em>memorable stays.</em></h2>
+          <span>Member access, plus secure tools for the Epsilon team.</span>
+        </div>
+        <div class="footer-employee-callout__actions">
+          <a class="footer-employee-callout__link" href="member-login.html">Member login <span aria-hidden="true">↗</span></a>
+          <a class="footer-employee-callout__secondary" href="employee.html">Employee login</a>
+        </div>
+      </section>
+      <div class="site-footer__main">
+        <a class="brand brand--footer" href="index.html#top" aria-label="Epsilon Clubs home">
+          <img class="brand__logo" src="assets/epsilon-logo-transparent.png" alt="Epsilon Clubs and Resorts Pvt. Ltd.">
+        </a>
+        <p>Make memories. Stay connected.</p>
+        <a class="footer-contact" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="site-footer__details">
+        <section class="site-footer__detail">
+          <h3>Ahmedabad Head Office</h3>
+          <address>520, Time Square Arcade, Thaltej–Shilaj Road, near Baghban Party Plot Road, Thaltej, Ahmedabad, Gujarat 380059</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Mumbai Office</h3>
+          <address>401, 4th Floor, 1 Aerocity, Sakinaka Safedpul, Andheri Kurla Road, Andheri (East), Mumbai 400072</address>
+        </section>
+        <section class="site-footer__detail">
+          <h3>Contact Epsilon</h3>
+          <a href="tel:18003096110">Toll-free: 18003-096110</a>
+          <a href="https://wa.me/919867561744" target="_blank" rel="noreferrer">WhatsApp: +91 98675 61744</a>
+          <a href="https://wa.me/917069269270" target="_blank" rel="noreferrer">WhatsApp: +91 70692 69270</a>
+          <a href="mailto:hello@epsilonclubs.com">hello@epsilonclubs.com</a>
+        </section>
+      </div>
+      <div class="site-footer__bottom">
+        <span>Made for time well spent.</span>
+        <span class="footer-links">
+          <a href="mumbai.html">Mumbai</a>
+          <a href="ahmedabad.html">Ahmedabad</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="membership.html">Membership</a>
+          <a href="about.html">About</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2025/03/ECAR-T-C.pdf" target="_blank" rel="noreferrer">Terms</a>
+          <a href="https://epsilonclubs.com/wp-content/uploads/2024/01/epsilon-clubs-privacy-policy.pdf" target="_blank" rel="noreferrer">Privacy</a>
+        </span>
+      </div>
+      <p class="site-footer__copyright">Copyright: Epsilon Clubs and Resorts Pvt Ltd - 2023–2026.</p>
+    </footer>
+  </body>
+</html>

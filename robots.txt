@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /employee.html
+Disallow: /payment.html
+Disallow: /member-login.html
+Disallow: /preview-3d.html
+Disallow: /api/
+
+Sitemap: https://epsilonclubs.com/sitemap.xml
